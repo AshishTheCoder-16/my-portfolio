@@ -363,6 +363,40 @@ export default function Home() {
               </a>
             </div>
 
+
+{/* Project 4 */}
+<div className="bg-[#FAF4F0] border border-[#E8D1C5] rounded-xl p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+
+  <h3 className="text-xl font-bold text-blue-950 mb-3">
+    Corporate Employee Task Management System
+  </h3>
+
+  <p className="text-gray-600 mb-4 leading-7">
+    A web-based employee task management system designed
+    to streamline task allocation, employee management,
+    and workflow monitoring within an organization.
+  </p>
+
+  <p className="text-[#995438] text-sm font-semibold mb-5">
+    HTML | CSS | Java | Spring Boot | JavaScript | MySQL
+  </p>
+
+  <p className="text-gray-600 text-sm mb-5">
+    Features: Admin and Employee Login, Employee Management,
+    Task Assignment, Task Tracking, Status Management,
+    Dashboard and Employee Performance Monitoring.
+  </p>
+
+  <p className="text-gray-600 text-sm font-semibold mb-5">
+    Role: Team Leader
+  </p>
+
+  <span className="text-gray-500 text-sm">
+    GitHub Repository Coming Soon
+  </span>
+</div>
+
+
           </div>
         </div>
       </section>
