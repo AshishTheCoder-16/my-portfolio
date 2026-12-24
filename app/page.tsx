@@ -1,17 +1,45 @@
 
 import Image from "next/image";
 
+
 const skills = [
+  // Data Analytics
   "Python",
   "SQL",
   "Microsoft Excel",
   "Power BI",
+  "Data Analysis",
+  "Data Visualization",
+  "MySQL",
+
+  // Business Analysis
+  "Business Analysis",
+  "Requirement Analysis",
+  "BRD",
+  "FRD",
+  "SRS",
+  "UAT",
+  "User Stories",
+  "Acceptance Criteria",
+  "Use Case Diagram",
+  "Process Flow",
+
+  // Tools & Methodologies
+  "Jira",
+  "Agile Methodology",
+  "Scrum",
+  "BPMN 2.0",
+  "Postman",
+  "API Testing",
+
+  // Web Development
   "HTML",
   "CSS",
   "React.js",
   "Next.js",
   "Git & GitHub",
 ];
+
 
 const certifications = [
   {
@@ -337,7 +365,11 @@ export default function Home() {
               <h3 className="text-xl font-bold text-blue-950 mb-3">
                 Wildlife Intrusion Alert System
               </h3>
-
+            <img
+  src="/projects/wildlife-alert.png"
+  alt="Wildlife Intrusion Alert System"
+  className="w-full h-70 object-cover rounded-xl"
+/>
               <p className="text-gray-600 mb-4 leading-7">
                 An AI-based farm monitoring system that detects
                 wild animals using computer vision and sends alerts
@@ -364,12 +396,19 @@ export default function Home() {
             </div>
 
 
+
 {/* Project 4 */}
 <div className="bg-[#FAF4F0] border border-[#E8D1C5] rounded-xl p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
 
   <h3 className="text-xl font-bold text-blue-950 mb-3">
     Corporate Employee Task Management System
   </h3>
+
+  <img
+    src="/projects/employee-task-management.png"
+    alt="Corporate Employee Task Management System"
+    className="w-full h-70 object-cover rounded-lg mb-5"
+  />
 
   <p className="text-gray-600 mb-4 leading-7">
     A web-based employee task management system designed
@@ -395,6 +434,7 @@ export default function Home() {
     GitHub Repository Coming Soon
   </span>
 </div>
+
 
 
           </div>
